@@ -1,0 +1,20 @@
+{
+  "name": "cc-switch",
+  "version": "0.3.0",
+  "description": "Save several Claude accounts under names and switch a running Claude Code session between them with /switch.",
+  "author": {
+    "name": "advtszn",
+    "url": "https://github.com/advtszn"
+  },
+  "homepage": "https://github.com/advtszn/cc-switch",
+  "repository": "https://github.com/advtszn/cc-switch",
+  "license": "MIT",
+  "keywords": [
+    "accounts",
+    "usage",
+    "login",
+    "session",
+    "switch"
+  ],
+  "types": "./types/index.d.ts"
+}

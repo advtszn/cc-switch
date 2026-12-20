@@ -1,0 +1,15 @@
+{
+  "name": "cc-switch",
+  "owner": {
+    "name": "advtszn",
+    "url": "https://github.com/advtszn"
+  },
+  "description": "Switch a running Claude Code session between accounts.",
+  "plugins": [
+    {
+      "name": "cc-switch",
+      "source": "./",
+      "description": "Switch a running Claude Code session between accounts with /switch."
+    }
+  ]
+}
